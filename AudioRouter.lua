@@ -389,7 +389,10 @@ function factory () return function ()
   
   end
 
-  if not chosen_route then return end -- Something went very wrong...
+  if not chosen_route or chosen_route:isnil() then -- Something went very wrong...
+    print("ERROR: Could not establish the chosen route!")
+    return
+  end
 
   ---------------------------------------------------------------------------------
   -------------- Step 8. Convert Aux Send 'Fader' dB to 0-to-1 Value --------------
