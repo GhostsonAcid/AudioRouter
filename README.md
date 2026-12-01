@@ -47,7 +47,7 @@ Simply [click here to download the AudioRouter.lua (v1.1) file](https://github.c
 
 ### macOS/Mac OS X:
 
-1. Open a Finder window, press cmd-shift-G, and type-in: ~/Library/Preferences/ardour9(or)mixbus12/scripts/
+1. Open a Finder window, press cmd-shift-G, and type-in: ~/Library/Preferences/Ardour9(or)Mixbus12/scripts/
 2. Place AudioRouter.lua in that scripts folder.
 3. _(continues below...)_
 
