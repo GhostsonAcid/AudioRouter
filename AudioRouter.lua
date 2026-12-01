@@ -198,11 +198,11 @@ function factory () return function ()
   end
 
   -- Add explicit options for creating a new track and/or bus:
-  route_values["--- Create New Audio Bus ---"] = "new_audio_bus" -- Due to the inclusion of "---" at the beginning, this will be
+  route_values["--- Create New Audio Bus (Stereo) ---"] = "new_audio_bus" -- Due to the inclusion of "---" at the beginning, this will be
   route_values["--- Create New Midi Bus ---"] = "new_midi_bus"   -- shown as the topmost/'default' setting (~99% of the time).
 
   if popup1_result["routing_direction"] == "route_from_track_or_bus" then
-    route_values["--- Create New Audio Track ---"] = "new_audio_track"
+    route_values["--- Create New Audio Track (Stereo) ---"] = "new_audio_track"
     route_values["--- Create New Midi Track ---"] = "new_midi_track"
   end
 
