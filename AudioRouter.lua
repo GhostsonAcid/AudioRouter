@@ -642,7 +642,7 @@ function factory () return function ()
       if created_count == 0 then
         if popup1_result["routing_direction"] == "route_from_track_or_bus" then
           final_popup_title = "No direct connection is needed!"
-          final_popup_main_text = "The selected bus is already receiving an direct connection from %s!\n%s"
+          final_popup_main_text = "The selected bus is already receiving a direct connection from %s!\n%s"
         else -- route_to_bus direction!
           final_popup_title = "No direct connection is needed!"
           final_popup_main_text = "The selected route already has a direct connection to %s!\n%s"
