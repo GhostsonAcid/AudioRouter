@@ -630,7 +630,7 @@ function factory () return function ()
                                   "• New Aux Send(s) created: %d\n\n• Aux Send(s) that already existed: %d\n%s"
         else -- route_to_bus direction!
           final_popup_title = "Success!"
-          final_popup_main_text = "All of the selected tracks/buses now have an Aux Send to %s!\n\n\n" ..
+          final_popup_main_text = "All of the selected routes now have an Aux Send to %s!\n\n\n" ..
                                   "• New Aux Send(s) created: %d\n\n• Aux Send(s) that already existed: %d\n%s"
         end
       end
@@ -672,7 +672,7 @@ function factory () return function ()
                                   "• New direct connections created: %d\n\n• Direct connections that already existed: %d\n%s"
         else -- route_to_bus direction!
           final_popup_title = "Success!"
-          final_popup_main_text = "All of the selected tracks/buses now have a direct connection to %s!\n\n\n" ..
+          final_popup_main_text = "All of the selected routes now have a direct connection to %s!\n\n\n" ..
                                   "• New direct connections created: %d\n\n• Direct connections that already existed: %d\n%s"
         end
       end
