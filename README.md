@@ -17,9 +17,9 @@ This tool can be quite helpful for large projects with complicated and/or numero
 - Select from all available *existing* tracks and/or buses in the session.
 - Route *from* the selected track(s)/bus(es) to a new or existing bus.
 - Route *to* the selected bus(es) from a new or existing track/bus.
-- Prevents self-routing/feedback situations.
 - Conveniently set the send level (in dB) you want to use for any new Aux Sends created (-default is 0dB).
 - Automatically saves the session just before making connections or creating new routes (i.e. tracks/buses), just in case something goes wrong.
+- Change "default_as_aux_send = true" (-near the top of the script) to _false_ if you prefer having _direct connections_ be the default setting instead.
 
 --------------------------------------------------
 
