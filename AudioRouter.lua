@@ -6,7 +6,7 @@ ardour {
   description = [[       This script lets you quickly route audio (directly or via
   Aux Send(s)) to/from one or more selected tracks/buses
   to a track/bus of your choosing, including a new one.
-  (v1.0) (2026-12-1)]]
+  (v1.1) (2026-12-1)]]
 }
 
 function factory () return function ()
@@ -45,7 +45,7 @@ function factory () return function ()
   ----------------------------------------------------------
   
   local dialog = LuaDialog.Dialog(
-    "AudioRouter (v1.0)",
+    "AudioRouter (v1.1)",
     {
       { type = "heading", title = "What routing would you like to achieve?" },
       { type = "dropdown",
