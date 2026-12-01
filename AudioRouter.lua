@@ -562,7 +562,7 @@ function factory () return function ()
     elseif popup1_result["routing_direction"] == "route_from_track_or_bus" then
 
       -- The chosen track/bus is the *source* this time, thus the selected routes are the targets:
-      for _, target in ipairs(routes) do
+      for target in routes:iter() do
         connect_audio_routes(chosen_route, target)
       end
 
