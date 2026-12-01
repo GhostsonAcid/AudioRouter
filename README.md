@@ -37,8 +37,7 @@ This tool can be quite helpful for large projects with complicated and/or numero
 
 ## Installation
 
--- WILL UPDATE SOON:
-Simply [click here to download the Aux_Send_Router.lua (v1.0) file](https://github.com/GhostsonAcid/Aux_Send_Router/releases/download/v1.0/Aux_Send_Router.lua), and then do the following based on your OS:
+Simply [click here to download the AudioRouter.lua (v1.1) file](https://github.com/GhostsonAcid/AudioRouter/releases/download/v1.1/AudioRouter.lua), and then do the following based on your OS:
 
 ### GNU/Linux:
 
@@ -81,4 +80,4 @@ If you're interested in getting into Lua scripting for Ardour, [this trove of ex
 
 _~Enjoy!_
 
-_J. K. Lookinland_
+J. K. Lookinland
