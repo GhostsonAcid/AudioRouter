@@ -11,9 +11,9 @@ ardour {
 
 function factory () return function ()
 
-  ------------------------------------------------------------------
-  -------------- Step 0: Establish User Configuration --------------
-  ------------------------------------------------------------------
+  --------------------------------------------------------------------------
+  -------------- Step 0: Establish User Configuration / Notes --------------
+  --------------------------------------------------------------------------
 
   -- Set to "false" if you want *direct connections* to be the default setting for this script:
   local default_as_aux_send = true
@@ -31,6 +31,14 @@ function factory () return function ()
     dropdown_connect_types["Option 2: Use Aux Send(s)"] = "aux"
 
   end
+
+  --[[  Thoughts for the future:
+        1. It would be nice in the future to create a track/bus with the same number of inputs/outputs
+        as the track(s)/bus(es) you're routing from.  For now though, stereo is the most common, and fine by me.
+
+        2. Also, perhaps add feedback prevention logic?  It remains that Ardour allows for situations like:
+        Buses A and B; A sends audio to B, and B sends audio to A.
+  ]]
 
   ----------------------------------------------------------
   -------------- Step 1: Create Initial Popup --------------
